@@ -76,3 +76,11 @@ const root = ReactDOM.createRoot(document.getElementById("root"));
 
 root.render(<RouterProvider router={appRouter}/>)
 //Namaste REACT🚀
+
+
+
+
+/// hello i am nandish
+
+
+///after auth of git
